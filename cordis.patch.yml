@@ -1,0 +1,5 @@
+# dsh-inspiration-wall bundle patch：把 Host 半区插入 Loader 树。
+# Client 半区由 package.json 的 dsh.client 声明进入 Web boot 图。
+- insert:
+    - id: inspiration-wall
+      name: dsh-inspiration-wall
